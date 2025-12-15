@@ -1,0 +1,22 @@
+[package]
+name = "sample-tracing-rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+opentelemetry = "0.31"
+opentelemetry-otlp = { version = "0.31", features = ["grpc-tonic"] }
+opentelemetry-semantic-conventions = { version = "0.31", features = [
+  "semconv_experimental",
+] }
+opentelemetry-stdout = "0.31"
+opentelemetry_sdk = { version = "0.31", features = [
+  "rt-tokio",
+  "spec_unstable_metrics_views",
+] }
+tokio = { version = "1.42.0", features = ["full"] }
+tonic = "0.14"
+tracing = "0.1.41"
+tracing-core = "0.1.33"
+tracing-opentelemetry = "0.32"
+tracing-subscriber = { version = "0.3.19" }
